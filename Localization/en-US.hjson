@@ -1,0 +1,38 @@
+Mods: {
+	SkipEvent: {
+		Keybinds.SkipEvent.DisplayName: Open SkipEvent panel
+
+		Chat: {
+			SkippedAll: All current events skipped!
+			Rewinding: Rewinding time...
+			RewoundTo: Time rewound to {0}
+			Morning: 4:30 AM
+			Evening: 7:30 PM
+			RewindActive: Please wait until the current time rewind ends.
+			EventStarted: "{0} event has started!"
+		}
+
+		UI: {
+			Title: SkipEvent Menu
+			SkipAll: Skip current event
+			JumpDay: Morning
+			JumpNight: Evening
+			StartEvent: Start Event
+			SkipAllHint: All vanilla events will be skipped
+			JumpDayHint: Rewind to 4:30 AM
+			JumpNightHint: Rewind to 7:30 PM
+		}
+
+		Event: {
+			Event_1: Goblin Army
+			Event_2: Frost Legion
+			Event_3: Pirate Invasion
+			Event_4: Martian Madness
+			Event_100: Blood Moon
+			Event_101: Slime Rain
+			Event_102: Eclipse
+			Event_103: Pumpkin Moon
+			Event_104: Frost Moon
+		}
+	}
+}

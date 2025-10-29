@@ -1,0 +1,38 @@
+Mods: {
+	SkipEvent: {
+		Keybinds.SkipEvent.DisplayName: Открыть панель SkipEvent
+
+		Chat: {
+			SkippedAll: Все текущие события прекращены!
+			Rewinding: Перемотка времени...
+			RewoundTo: Время перемотано до {0}
+			Morning: 4:30
+			Evening: 19:30
+			RewindActive: Пожалуйста, дождитесь окончания текущей перемотки времени
+			EventStarted: Начато событие {0}!
+		}
+
+		UI: {
+			Title: Меню SkipEvent
+			SkipAll: Закончить событие
+			JumpDay: Утро
+			JumpNight: Вечер
+			StartEvent: Начать событие
+			SkipAllHint: Все ванильные события будут завершены
+			JumpDayHint: Перемотать время до 4:30
+			JumpNightHint: Перемотать время до 19:30
+		}
+
+		Event: {
+			Event_1: Армия гоблинов
+			Event_2: Морозный легион
+			Event_3: Нашествие пиратов
+			Event_4: Марсианское безумие
+			Event_100: Кровавая луна
+			Event_101: Слизневый дождь
+			Event_102: Солнечное затмение
+			Event_103: Тыквенная луна
+			Event_104: Морозная луна
+		}
+	}
+}
